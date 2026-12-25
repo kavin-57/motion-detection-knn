@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Generated at runtime by main.py (reproducible, not checked in)
+confusion_matrix.png
+model_comparison.png
+motion_detection_summary.csv
+
+# Local datasets (not included in the repo -- see README "Dataset")
+data/
